@@ -70,4 +70,5 @@
 </p>
 
 <p align="center">
-mg src="https://capsule-render.vercel.app/api?type=waving
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7CC4F5,50:1E4FA8,100:0B1F4D&height=100&section=footer" alt="Footer" />
+</p>
