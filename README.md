@@ -1,6 +1,6 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F4D,50:1E4FA8,100:7CC4F5&height=200&section=header&text=Marcos%20Guti%C3%A9rrez&fontSize=50&fontColor=ffffff&fontAlignY=35&animation=twinkling&desc=Networked%20Systems%20Administration%20Student%20%7C%20DevSecOps%20%26%20Cloud&descSize=16&descAlignY=55" alt="Marcos Gutiérrez banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F4D,50:1E4FA8,100:7CC4F5&height=200&section=header&text=Marcos%20Guti%C3%A9rrez&fontSize=50&fontColor=ffffff&fontAlignY=35&animation=twinkling&desc=Networked%20Systems%20Administration%20Student%20%7C%20DevSecOps%20and%20Cloud&descSize=16&descAlignY=55" alt="Marcos Gutiérrez banner" />
 </p>
 
 ## About Me
@@ -62,6 +62,15 @@
   <a href="https://marcosgutierrez26.github.io/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-1E4FA8?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" />
   </a>
+</p>
+
+<!-- Footer -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=marcosgutierrez26&label=Profile%20views&color=1E4FA8&style=flat-square" alt="Profile views" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7CC4F5,50:1E4FA8,100:0B1F4D&height=100&section=footer" alt="Footer" />
 </p>
 
 <!-- Footer -->
