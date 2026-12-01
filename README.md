@@ -70,12 +70,4 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7CC4F5,50:1E4FA8,100:0B1F4D&height=100&section=footer" alt="Footer" />
-</p>
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=marcosgutierrez26&label=Profile%20views&color=1E4FA8&style=flat-square" alt="Profile views" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7CC4F5,50:1E4FA8,100:0B1F4D&height=100&section=footer" alt="Footer" />
-</p>
+mg src="https://capsule-render.vercel.app/api?type=waving
