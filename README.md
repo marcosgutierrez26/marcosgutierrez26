@@ -1,2 +1,74 @@
-# README.md
-About me and my goals
+<!-- Banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F4D,50:1E4FA8,100:7CC4F5&height=200&section=header&text=Marcos%20Guti%C3%A9rrez&fontSize=50&fontColor=ffffff&fontAlignY=35&animation=twinkling&desc=Networked%20Systems%20Administration%20Student%20%7C%20DevSecOps%20%26%20Cloud&descSize=16&descAlignY=55" alt="Marcos Gutiérrez banner" />
+</p>
+
+## About Me
+
+- 2nd-year student of **Networked Computer Systems Administration (ASIR)**
+- Doing a **Cybersecurity specialization** with **Accenture**
+- Preparing the **AWS Certified Solutions Architect – Associate**
+- Currently working on **[devsecops-lab](https://github.com/marcosgutierrez26/devsecops-lab)** and my **[portfolio](https://marcosgutierrez26.github.io/)**
+- Fun fact: I play **chess**
+
+## Focus Areas
+
+- **DevSecOps**
+- **Cloud**
+
+## Languages
+
+- Spanish — Native
+- English — B2
+- German — Learning
+
+## Tech Stack
+
+> **Scripting**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt="Bash" width="40" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/powershell/powershell-original.svg" alt="PowerShell" width="40" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="40" height="40" />
+</p>
+
+> **Containers & Cloud**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" width="40" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="40" height="40" />
+</p>
+
+> **Systems**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" width="40" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows11/windows11-original.svg" alt="Windows" width="40" height="40" />
+</p>
+
+> **Tools**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="40" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" width="40" height="40" />
+</p>
+
+## Connect with Me
+
+<p>
+  <a href="https://www.linkedin.com/in/marcos-guti%C3%A9rrez-de-los-reyes-/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://marcosgutierrez26.github.io/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-1E4FA8?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" />
+  </a>
+</p>
+
+<!-- Footer -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=marcosgutierrez26&label=Profile%20views&color=1E4FA8&style=flat-square" alt="Profile views" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7CC4F5,50:1E4FA8,100:0B1F4D&height=100&section=footer" alt="Footer" />
+</p>
