@@ -36,20 +36,49 @@
 
 <p>
   <img src="https://cdn.jsdelivr.net/npm/devicon/icons/docker/docker-original.svg" alt="Docker" width="40" height="40" />
+  <img src="https://cdn.simpleicons.org/kubernetes/326CE5" alt="Kubernetes" width="40" height="40" />
   <img src="https://cdn.jsdelivr.net/npm/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="40" height="40" />
+</p>
+
+> **Web & Testing**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/npm/devicon/icons/flask/flask-original.svg" alt="Flask" width="40" height="40" />
+  <img src="https://cdn.jsdelivr.net/npm/devicon/icons/pytest/pytest-original.svg" alt="pytest" width="40" height="40" />
+  <img src="https://cdn.simpleicons.org/gunicorn/499848" alt="Gunicorn" width="40" height="40" />
+</p>
+
+> **Security**
+
+<p>
+  <img src="https://img.shields.io/badge/Lynis-1E4FA8?style=flat-square" alt="Lynis" height="28" />
+  <img src="https://img.shields.io/badge/ufw-1E4FA8?style=flat-square" alt="ufw" height="28" />
+  <img src="https://img.shields.io/badge/fail2ban-1E4FA8?style=flat-square" alt="fail2ban" height="28" />
+  <img src="https://img.shields.io/badge/Bandit-1E4FA8?style=flat-square" alt="Bandit" height="28" />
+  <img src="https://img.shields.io/badge/pip--audit-1E4FA8?style=flat-square" alt="pip-audit" height="28" />
+</p>
+
+> **Databases**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/npm/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" height="40" />
+  <img src="https://cdn.jsdelivr.net/npm/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40" />
 </p>
 
 > **Systems**
 
 <p>
   <img src="https://cdn.jsdelivr.net/npm/devicon/icons/linux/linux-original.svg" alt="Linux" width="40" height="40" />
+  <img src="https://cdn.simpleicons.org/ubuntu/E95420" alt="Ubuntu" width="40" height="40" />
   <img src="https://cdn.jsdelivr.net/npm/devicon/icons/windows11/windows11-original.svg" alt="Windows" width="40" height="40" />
+  <img src="https://cdn.simpleicons.org/vmware/607078" alt="VMware" width="40" height="40" />
 </p>
 
 > **Tools**
 
 <p>
   <img src="https://cdn.jsdelivr.net/npm/devicon/icons/git/git-original.svg" alt="Git" width="40" height="40" />
+  <img src="https://cdn.jsdelivr.net/npm/devicon/icons/github/github-original.svg" alt="GitHub" width="40" height="40" />
   <img src="https://cdn.jsdelivr.net/npm/devicon/icons/vscode/vscode-original.svg" alt="VS Code" width="40" height="40" />
 </p>
 
