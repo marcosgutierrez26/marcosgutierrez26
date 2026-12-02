@@ -3,6 +3,11 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F4D,50:1E4FA8,100:7CC4F5&height=200&section=header&text=Marcos%20Guti%C3%A9rrez&fontSize=50&fontColor=ffffff&fontAlignY=35&animation=twinkling&desc=Networked%20Systems%20Administration%20Student%20%7C%20DevSecOps%20and%20Cloud&descSize=16&descAlignY=55" alt="Marcos Gutiérrez banner" />
 </p>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=800&color=7CC4F5&center=true&vCenter=true&width=600&lines=Securing+infrastructure+from+day+one;Linux+hardening+%7C+Docker+%7C+CI%2FCD;Preparing+AWS+Solutions+Architect" alt="Typing SVG" />
+</p>
+
+
 ## About Me
 
 - 2nd-year student of **Networked Computer Systems Administration (ASIR)**
@@ -80,6 +85,12 @@
   <img src="https://cdn.jsdelivr.net/npm/devicon/icons/git/git-original.svg" alt="Git" width="40" height="40" />
   <img src="https://cdn.jsdelivr.net/npm/devicon/icons/github/github-original.svg" alt="GitHub" width="40" height="40" />
   <img src="https://cdn.jsdelivr.net/npm/devicon/icons/vscode/vscode-original.svg" alt="VS Code" width="40" height="40" />
+</p>
+
+## GitHub Stats
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=marcosgutierrez26&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 ## Connect with Me
