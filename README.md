@@ -14,6 +14,7 @@
 - Doing a **Cybersecurity specialization** with **Accenture**
 - Preparing the **AWS Certified Solutions Architect – Associate**
 - Currently working on **[devsecops-lab](https://github.com/marcosgutierrez26/devsecops-lab)** and my **[portfolio](https://marcosgutierrez26.github.io/)**
+- Latest project: [mini-nortelog-k8s](https://github.com/marcosgutierrez26/mini-nortelog-k8s), a local Kubernetes lab with k3d, Traefik, PostgreSQL and a CI pipeline that deploys to a real cluster
 - Fun fact: I play **chess**
 
 ## Focus Areas
